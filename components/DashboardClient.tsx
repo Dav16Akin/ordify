@@ -39,7 +39,7 @@ interface Props {
 }
 
 const ORIGIN =
-  typeof window !== "undefined" ? window.location.origin : "http://localhost:3000";
+  typeof window !== "undefined" ? window.location.origin : "https://ordify-ochre.vercel.app";
 
 export default function DashboardClient({
   user,
