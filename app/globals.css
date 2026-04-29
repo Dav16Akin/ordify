@@ -1,26 +1,29 @@
 @import "tailwindcss";
 
-:root {
-  --brand: #16a34a;
-  --brand-dark: #15803d;
-  --brand-light: #dcfce7;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  background: #f9fafb;
-  color: #111827;
-}
-
-/* smooth page transitions */
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(8px); }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
   to   { opacity: 1; transform: translateY(0); }
 }
-
-.page-enter {
-  animation: fadeIn 0.3s ease forwards;
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}
+
+.au-0 { animation: fadeUp 0.65s ease both; }
+.au-1 { animation: fadeUp 0.65s 0.12s ease both; }
+.au-2 { animation: fadeUp 0.65s 0.22s ease both; }
+.au-3 { animation: fadeUp 0.65s 0.32s ease both; }
+.au-4 { animation: fadeUp 0.65s 0.42s ease both; }
+.au-5 { animation: fadeUp 0.65s 0.52s ease both; }
+.anim-float { animation: float 4s ease-in-out infinite; }
+.page-enter { animation: fadeUp 0.35s ease both; }
+
+body { background: #f9fafb; color: #111827; }
+
+/* Phone mockup inner content font sizing */
+.mockup-text-xs { font-size: 9px; }
+.mockup-text-sm { font-size: 11px; }

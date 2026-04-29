@@ -25,6 +25,7 @@ export default async function DashboardPage() {
     name: string;
     price: number;
     image_url: string | null;
+    is_sold_out: boolean;
   }[] = [];
 
   if (vendor) {
